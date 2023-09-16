@@ -1,6 +1,11 @@
 Welkom bij mijn visitekaartje! Hierbij ga ik de stappen die ik heb gevolgd laten zien en uitleggen.
 
-Ik ben begonnen met het lezen van de hele opdracht. Hierdoor kon ik begrijpen waar ik moest beginnen en hoe ik deze opdracht moest eindigen. Daarna begon ik met het maken van 8 schetsen.
+Ik ben begonnen met het lezen van de hele opdracht. Hierdoor kon ik begrijpen waar ik moest beginnen en hoe ik deze opdracht moest eindigen.
+![analyse fase ](https://github.com/Belkace1/your-tribe-profile-card/assets/59538876/9fdaeb84-8f3d-4cda-94b1-678e7ee402db)
+
+Daarna begon ik met het maken van 8 schetsen.
+![IMG_20230917_004126849](https://github.com/Belkace1/your-tribe-profile-card/assets/59538876/0979567b-48ad-4293-a5dc-0f3dc84b8dea)
+
 De bedoeling was om 8 keer een verschillende visitekaartje van mezelf te schetsen en om daarna voor feedback te vragen. Het was vooral moeilijk om te visualiseren wat ik wou doen met mijn website en wat precies zou passen bij de visuele hierachie. Het toepassen van de theorie op de sketch was dus best wel uitdagend. Het duurde mij daardoor ook langer om klaar te zijn met mijn sketches. Uit de feedback bleek vooral dat ik niet de visuele hierachie goed had toegepast, ik had namelijk de aandacht te veel verdeeld en weinig witruimte of kleur. Jammer genoeg had ik wel de fout gemaakt om te beginnen met coderen zonder zeker te weten welke schets ik wou volgen. Hierdoor duurde het langer om te coderen na mijn gevoel. Na meerdere keren proberen heb ik uiteindelijk een schets gemaakt die ik definitief probeerde te volgen.  Hierbij de schets die ik heb gevolgd: 
 ![image](https://github.com/Belkace1/your-tribe-profile-card/assets/59538876/5d995220-9443-4d27-a5e1-ad6fe45570f6)
 
